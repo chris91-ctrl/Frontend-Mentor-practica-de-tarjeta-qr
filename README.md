@@ -27,7 +27,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### What I learned
 
-Ni experiencia aprendiendo en esta primera practica fue bastante amplia aprendi 
+Mi experiencia aprendiendo en esta primera practica fue bastante amplia aprendi 
 un poco de figma, pero en cuanto a la practica trate de ser lo mas semantico 
 posible en cuanto al html, en el css utilice para el centrado del contenedor 
 con la info del qr hice el centrado con position relative en el padre y position absolute en el hijo y las propiedades top: 50%; , left: 50%;
